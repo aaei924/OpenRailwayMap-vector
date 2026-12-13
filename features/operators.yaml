@@ -1834,9 +1834,21 @@ operators:
 
   - country: KR
     names:
+      # Korea National Railway
+      - '국가철도공단'
+    color: '#72BF44'
+
+  - country: KR
+    names:
       # Seoul Metro
       - '서울교통공사'
     color: '#293896'
+
+  - country: KR
+    names:
+      # Metro9
+      - '서울시메트로9호선'
+    color: '#A86809'
 
   - country: KR
     names:
